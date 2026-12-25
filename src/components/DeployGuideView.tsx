@@ -35,7 +35,7 @@ const STEPS = [
   {
     num: '02',
     title: 'Create a Render Web Service',
-    body: 'Connect the repository in Render with Build Command "npm install", Start Command "node server.js", and Health Check Path "/health".',
+    body: 'Connect the repository in Render with Build Command "npm install", Start Command "node fayda-proxy-api/server.js" (or "node server.js" if Root Directory is set to fayda-proxy-api), and Health Check Path "/health".',
   },
   {
     num: '03',

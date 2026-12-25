@@ -43,11 +43,7 @@ Public health check for Render and UptimeRobot (no auth required).
 
 ```json
 {
-  "status": "ok",
-  "service": "fayda-proxy-api",
-  "uptime_seconds": 42,
-  "active_sessions": 0,
-  "timestamp": "2026-01-01T00:00:00.000Z"
+  "ok": true
 }
 ```
 

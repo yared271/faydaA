@@ -20,11 +20,7 @@ const ENDPOINTS: EndpointSpec[] = [
     auth: 'Public',
     summary: 'Liveness probe for Render health checks and UptimeRobot pings.',
     responseExample: `{
-  "status": "ok",
-  "service": "fayda-proxy-api",
-  "uptime_seconds": 42,
-  "active_sessions": 0,
-  "timestamp": "2026-12-24T21:52:00.000Z"
+  "ok": true
 }`,
     curl: `curl -s https://<your-service>.onrender.com/health`,
   },

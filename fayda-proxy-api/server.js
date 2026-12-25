@@ -255,7 +255,6 @@ export function createFaydaApiRouter(options = {}) {
 
   const account = options.accountState || parseInitialPlanConfig(env);
   const sessions = new Map();
-  const startedAt = Date.now();
   const otpAdapter = options.requestUpstreamOtp || requestUpstreamOtp;
   const pdfAdapter = options.fetchUpstreamPdf || fetchUpstreamPdf;
   const allowedOrigins = parseAllowedOrigins(env.CORS_ALLOWED_ORIGINS);
@@ -345,13 +344,7 @@ export function createFaydaApiRouter(options = {}) {
   // Public health check for Render & UptimeRobot
   router.get('/health', (_req, res) => {
     pruneExpiredSessions();
-    return res.status(200).json({
-      status: 'ok',
-      service: 'fayda-proxy-api',
-      uptime_seconds: Math.floor((Date.now() - startedAt) / 1000),
-      active_sessions: sessions.size,
-      timestamp: new Date().toISOString(),
-    });
+    return res.status(200).json({ ok: true });
   });
 
   const apiRateLimit = createRateLimiter({
