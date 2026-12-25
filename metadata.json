@@ -1,0 +1,6 @@
+{
+  "name": "fayda-proxy-api",
+  "description": "Modular Node.js (Express) backend proxy API for Fayda OTP and PDF workflows with Bearer auth, credit accounting, and Render deployment files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
